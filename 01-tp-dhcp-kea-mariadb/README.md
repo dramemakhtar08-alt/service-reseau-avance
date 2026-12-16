@@ -1,9 +1,9 @@
 # TP : Serveur DHCP Kea avec stockage des baux dans MariaDB
 
-**Université Cheikh Anta Diop - École Supérieure Polytechnique**
-Département Génie Informatique 
-Licence 3 GLSI A – Module : Service réseau avancé - Année 2026-2027
+**UCAD/ESP**
+Module : Service réseau avancé en **L3 GLSI A**,
 Enseignant : Dr. KEBA GUEYE 
+Date : 16/12/26
 
 **Réalisé par :**
 
