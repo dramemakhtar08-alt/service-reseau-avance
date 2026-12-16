@@ -1,8 +1,8 @@
-# Service Réseau Avancé – Travaux Pratiques
+# Service Réseau Avancé / Travaux Pratiques
 
-**Université Cheikh Anta Diop – École Supérieure Polytechnique**
-Département Génie Informatique – Licence 3 GLSI A
-Enseignant : Dr. KEBA GUEYE – Année 2026-2027
+**Université Cheikh Anta Diop - École Supérieure Polytechnique**
+Département Génie Informatique - Licence 3 GLSI A
+Enseignant : Dr. KEBA GUEYE - Année 2026-2027
 Auteur : El Hadji Makhtar DRAMÉ
 
 Ce dépôt regroupe l'ensemble des TP réalisés dans le module **Service réseau avancé**.
