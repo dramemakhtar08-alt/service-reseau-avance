@@ -1,8 +1,8 @@
 # TP DNS : serveur secondaire `ns2` pour `groupe3.lab`
 
-**Université Cheikh Anta Diop – École Supérieure Polytechnique**
-Département Génie Informatique – Licence 3 GLSI A – Module : Service réseau avancé
-Enseignant : Dr. KEBA GUEYE – Année 2026-2027
+**UCAD/ESP**
+Module : Service réseau avancé
+Enseignant : Dr. KEBA GUEYE  Année 2026-2027
 
 **Binôme :**
 
@@ -307,18 +307,11 @@ Le serveur secondaire remplit son rôle : le service DNS reste disponible malgr�
 
 ---
 
-## 9. Difficultés rencontrées
 
-| Problème | Cause | Solution |
-|---|---|---|
-| `dig` vers `ns2` sans réponse (timeout), alors que `ping` fonctionne | Le port 53 n'était ouvert dans `ufw` que pour `192.168.1.0/24` | Ouvrir le port 53 (UDP et TCP) pour `192.168.3.0/24` |
-| `ns2` donnait la zone entière à n'importe qui (AXFR) | Aucune restriction de transfert sur `ns2` | `allow-transfer { none; };` dans les options de `ns2` |
-| Après `join`, ZeroTier affiche `ACCESS_DENIED` | Ma machine n'était pas encore autorisée | Aissata autorise la machine dans l'interface ZeroTier |
-| Un secret TSIG est apparu sur une capture d'Aissata | Le fichier de clé avait été affiché dans le terminal | Nouvelle clé, transmise sans l'afficher. La capture n'est pas dans le dépôt. |
 
 ---
 
-## 10. Conclusion
+## 9. Conclusion
 
 J'ai déployé `ns2` comme serveur DNS secondaire de `groupe3.lab` : installation de BIND9, rattachement au réseau ZeroTier, zones directe et inverse de type `secondary`, transferts depuis `ns1`, propagation vérifiée par le numéro de série. Les tests ont aussi mis en évidence trois points : le pare-feu doit autoriser le port 53 du bon réseau, il faut interdire les transferts de zone sur le secondaire, et une clé TSIG protège les échanges entre les deux serveurs. Enfin, l'arrêt de `ns1` a montré que `ns2` assure la continuité du service.
 
