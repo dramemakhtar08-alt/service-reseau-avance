@@ -1,9 +1,9 @@
 # TP : Accès distant sécurisé avec SSH, VNC, RDP et noVNC
 
 **UCAD/ESP**
-Module : Service réseau avancé en L3 GLSI A
-Enseignant : Dr. KEBA GUEYE 
-Année 2026-2027
+Module : Service réseau avancé en **L3 GLSI A**,
+Enseignant : Dr. KEBA GUEYE,
+Date : 16/12/26
 
 **Réalisé par :**
 
