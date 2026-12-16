@@ -1,8 +1,9 @@
 # TP : Accès distant sécurisé avec SSH, VNC, RDP et noVNC
 
-**Université Cheikh Anta Diop – École Supérieure Polytechnique**
-Département Génie Informatique – Licence 3 GLSI A – Module : Service réseau avancé
-Enseignant : Dr. KEBA GUEYE – Année 2026-2027
+**UCAD/ESP**
+Module : Service réseau avancé en L3 GLSI A
+Enseignant : Dr. KEBA GUEYE 
+Année 2026-2027
 
 **Réalisé par :**
 
